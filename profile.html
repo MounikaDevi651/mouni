@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lanjipalli Mounika Devi | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#4a90e2,#1f4e79);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-size:2.5rem;
+}
+
+header p{
+    margin-top:10px;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:20px 0;
+}
+
+section{
+    background:white;
+    margin:20px 0;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#1f4e79;
+    margin-bottom:15px;
+}
+
+ul{
+    margin-left:20px;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill{
+    background:#1f4e79;
+    color:white;
+    padding:8px 15px;
+    border-radius:20px;
+}
+
+.contact a{
+    color:#1f4e79;
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#1f4e79;
+    color:white;
+    margin-top:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 20px;
+    background:#1f4e79;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:#163a5a;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Lanjipalli Mounika Devi</h1>
+    <p>BCA Student | Python Programmer | Aspiring Software Developer</p>
+</header>
+
+<div class="container">
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Motivated and detail-oriented BCA student with foundational knowledge
+            in software development, databases, data analysis, and web development.
+            Skilled in Python programming, DBMS, and problem-solving with certifications
+            in AI/ML, Cybersecurity, and Software Engineering.
+        </p>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <ul>
+            <li><strong>BCA</strong> - Aditya Degree College for Women (2024–2027) - 85%</li>
+            <li><strong>Intermediate (BiPC)</strong> - Sri Chaitanya Junior College (2022–2024) - 92%</li>
+            <li><strong>SSC</strong> - Sri Saraswathi Educational Academy (2022) - 90%</li>
+        </ul>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills">
+            <div class="skill">Python</div>
+            <div class="skill">DBMS</div>
+            <div class="skill">Web Development</div>
+            <div class="skill">Microsoft Excel</div>
+            <div class="skill">Communication</div>
+            <div class="skill">Teamwork</div>
+            <div class="skill">Problem Solving</div>
+            <div class="skill">Adaptability</div>
+        </div>
+    </section>
+
+    <section id="certifications">
+        <h2>Certifications</h2>
+        <ul>
+            <li>Cisco Python Essentials</li>
+            <li>Web Development Hackathon Participation</li>
+            <li>AIML (Ulearn)</li>
+            <li>Advanced Microsoft Excel</li>
+            <li>Pearson MePro</li>
+            <li>Claude 101 & Claude AI Framework Foundations</li>
+            <li>Cybersecurity Fundamentals</li>
+            <li>Software Engineering Courses</li>
+        </ul>
+    </section>
+
+    <section id="achievements">
+        <h2>Achievements</h2>
+        <ul>
+            <li>National Saraswathi Scholarship for Academic Excellence</li>
+            <li>Participated in Web Development Hackathon</li>
+            <li>Top Academic Performer in Intermediate (92%) and SSC (90%)</li>
+        </ul>
+    </section>
+
+    <section id="languages">
+        <h2>Languages</h2>
+        <ul>
+            <li>Telugu</li>
+            <li>English</li>
+        </ul>
+    </section>
+
+    <section id="interests">
+        <h2>Interests</h2>
+        <ul>
+            <li>Coding</li>
+            <li>AI Research</li>
+        </ul>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <p><strong>Phone:</strong> 9951483863</p>
+        <p><strong>Email:</strong> lmounika753@gmail.com</p>
+        <p>
+            <strong>LinkedIn:</strong>
+            <a href="https://www.linkedin.com/in/lanjipalli-mounika-devi-b17517341" target="_blank">
+                View Profile
+            </a>
+        </p>
+
+        <button class="btn" onclick="showMessage()">Hire Me</button>
+        <p id="message" style="margin-top:10px;"></p>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Lanjipalli Mounika Devi | Portfolio Website</p>
+</footer>
+
+<script>
+function showMessage(){
+    document.getElementById("message").innerHTML =
+    "Thank you for visiting my portfolio! Feel free to contact me.";
+}
+</script>
+
+</body>
+</html>
